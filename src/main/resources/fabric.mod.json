@@ -9,7 +9,7 @@
 		"homepage": "https://untode.su/",
 		"sources": "https://codeberg.org/untodesu/anarmotd"
 	},
-	"license": "GPL-3-only",
+	"license": "GPL-3.0-only",
 	"environment": "*",
 	"entrypoints": {
 		"server": ["su.untode.anarmotd.AnarMOTD"]
