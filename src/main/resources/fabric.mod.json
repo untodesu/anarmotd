@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "anarmotd",
+	"version": "${version}",
+	"name": "AnarMOTD",
+	"description": "A 2b2t-esque MOTD Paper plugin",
+	"authors": ["untodesu"],
+	"contact": {
+		"homepage": "https://untode.su/",
+		"sources": "https://codeberg.org/untodesu/anarmotd"
+	},
+	"license": "GPL-3-only",
+	"environment": "*",
+	"entrypoints": {
+		"server": ["su.untode.anarmotd.AnarMOTD"]
+	},
+	"mixins": [
+		"anarmotd.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

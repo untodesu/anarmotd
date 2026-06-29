@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "su.untode.anarmotd.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ServerStatusMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
