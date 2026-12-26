@@ -201,7 +201,8 @@ public class MotdConfig {
                     case "bold"             -> style.withBold(true);
                     case "italic"           -> style.withItalic(true);
                     case "underline"        -> style.withUnderlined(true);
-                    case "strikethrough"    -> style.withObfuscated(true);
+                    case "strikethrough"    -> style.withStrikethrough(true);
+                    case "obfuscated"       -> style.withObfuscated(true);
                     default                 -> style;
                 };
             }

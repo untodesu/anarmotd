@@ -8,7 +8,7 @@ import org.slf4j.LoggerFactory;
 
 public class AnarMOTD implements DedicatedServerModInitializer {
 	public static final Logger LOGGER = LoggerFactory.getLogger("AnarMOTD");
-	public static MotdConfig config;
+	public static volatile MotdConfig config;
 
 	private void reloadConfig() {
 		config = MotdConfig.load();
